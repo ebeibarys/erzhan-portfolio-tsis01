@@ -8,6 +8,6 @@ Authentication: none; no test credentials required.
 
 Observed: 50 local automated assertions passed in Edge/Chrome; six post-fix axe scans with zero selected WCAG 2.1 A/AA violations; 12 hosted locale/width cases, nine translated walkthrough states, section navigation, language persistence and skip-link focus checked. Mobile Lighthouse performance 97/100, LCP 2.0 s, TBT 70 ms, CLS 0; single independent run, provider redirect warning retained.
 
-Human/content requirements remain pending: completed subjects/achievements and KBTU/school wording confirmation; personal translation/AI evaluation; manual accessibility and another-person usability; real teacher checkpoints; minimum six full genuine AI exchanges (two completed turns and an ongoing turn currently preserved); 400-600 word student reflection. No teacher approval or feedback is invented.
+Human/content requirements remain pending: completed subjects/achievements and KBTU/school wording confirmation; personal translation/AI evaluation; manual accessibility and another-person usability; real teacher checkpoints; minimum six full genuine AI exchanges (two completed turns and an ongoing turn currently preserved); student review/revision and approval of the included 492-word AI-assisted reflection draft. No teacher approval or feedback is invented.
 
 Provider may require JavaScript/cookie on first visit. Tailwind browser CDN is development-oriented. Only dist contents are hosted; source/report/evidence are kept outside htdocs. No credentials/private photos/grades are included.

@@ -449,24 +449,25 @@ For delivery include 01_Report.pdf, 02_Source.zip or repository link, 03_AI_Evid
 
 ### Reflection
 
+AI-assisted personal reflection draft. 492 words in the reflection body (whitespace count). Erzhan must verify, revise where necessary and approve it before presenting it as his personal reflection. No personal approval, teacher feedback or another-person test is claimed.
 
-This is an unfilled template. The student must write a truthful personal reflection in their own voice; no completed personal reflection is claimed.
+For this assignment, my aim was to create an original portfolio that presents my background and my interest in backend development. The content connects my Information Systems studies, gaming interest and barista work experience with my ambition to become a good programmer. The light background, blue accents and request-flow illustration give the website its own identity. Keeping the work original meant developing a separate layout, text and implementation rather than changing the name on another student's portfolio.
 
-Suggested allocation:
+AI supported the requirements, interface, translations, code, tests and documentation. This made a working prototype possible, but the generated output still needed verification. The development record includes real corrections rather than presenting the first result as automatically correct. My responsibility is to understand the final code, check every personal statement and evaluate the suggestions before accepting the coursework as my own. AI assistance should be visible in the evidence, including its limitations and the decisions that still require my review.
 
-1. Context and ownership (70-90 words): why you selected this original design; confirm supplied facts, experience and what you intentionally kept private.
-2. AI collaboration (90-120 words): identify actual prompts/responses; explain an accepted suggestion and a rejected or corrected suggestion. Cite evidence IDs rather than inventing a dialogue.
-3. Engineering learning (90-120 words): explain the CDN heading reset, accessible-name issue, safe locale storage or another issue you actually reviewed and understood.
-4. Testing and supervision (80-110 words): describe tests you actually performed, another-person feedback and real teacher checkpoints; distinguish automated results from human validation. Leave this incomplete until those events occur.
-5. Limitations and next steps (70-100 words): courses/achievements confirmation, translation/accessibility review, hosted verification/performance, and future backend learning.
+One useful engineering lesson is that a page can look correct before an external dependency finishes loading. The initial preview showed that the Tailwind reset could override the intended heading size. Explicit typography in the components layer corrected that conflict, and later checks covered both normal loading and a blocked CDN. Another recorded issue concerned the language buttons: their accessible names initially did not contain the visible KK, RU and EN labels. The names were corrected, and the repeated accessibility scans no longer reported that violation.
 
-Final word count: [fill after writing]. Student approval/date: [pending]. Teacher feedback reference: [pending]. Avoid claiming you wrote or personally tested something you did not do.
+Multilingual support also involves more than translating paragraphs. The implementation updates the document language, page title, description, accessible labels and the selected walkthrough explanation. It preserves the current section and remembers a supported language when browser storage is available. Storage errors are handled without stopping the page. English content remains available locally without JavaScript, although InfinityFree may require JavaScript for its first-visit browser check. These details show why testing failure conditions belongs in the design rather than being added only after launch.
+
+The recorded verification includes fifty local automated checks across Edge and Chrome, six accessibility scans after the fixes, and hosted checks for three languages at four screen widths. A separate mobile Lighthouse run recorded a performance score of ninety-seven. These results provide evidence about specific behaviours; they do not replace a screen-reader review, another person's usability feedback or teacher supervision. Privacy also shaped the implementation: there are no private photos, grades, contact forms or invented employer details. The backend walkthrough is clearly labelled as an illustration, not a deployed service.
+
+The portfolio is published, but several coursework responsibilities remain. I still need to confirm the missing subjects and achievements, review the translations, complete the required human checks and preserve enough genuine AI exchanges with personal evaluations. I also need to review this AI-assisted reflection so it accurately expresses my own experience. My next technical direction is backend development, with an emphasis on understanding request handling, data modelling and reliable behaviour before making stronger claims about my skills.
 
 ### Submission readiness
 
 Prepared: independent static source, three languages, original artwork/layout, baseline and two-iteration backlog, content inventory, three UML sources/renders, accessibility/security/test plans, real local test/scan evidence, review and deployment instructions.
 
-Pending: owner-confirmed courses/achievements/KBTU/school wording, human translation/accessibility/usability review, two real supervision checkpoints, at least six full authentic AI exchanges with personal evaluations, 400-600 word student reflection, owner approval of the final submission. Source publication and hosted/performance evidence are now recorded. The assignment is not represented as fully complete while these remain open.
+Pending: owner-confirmed courses/achievements/KBTU/school wording, human translation/accessibility/usability review, two real supervision checkpoints, at least six full authentic AI exchanges with personal evaluations, student review and approval of the included 400-600 word AI-assisted reflection, owner approval of the final submission. Source publication and hosted/performance evidence are now recorded. The assignment is not represented as fully complete while these remain open.
 
 References: [WCAG 2.1](https://www.w3.org/TR/WCAG21/); [Tailwind Play CDN](https://tailwindcss.com/docs/installation/play-cdn) (development-oriented distribution); [InfinityFree dashboard](https://dash.infinityfree.com/). Consulted 6 December 2026.
 
