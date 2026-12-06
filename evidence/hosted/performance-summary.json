@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06T15:54:21.114Z",
+  "url": "https://24b031745.freedev.app/",
+  "finalURL": "https://24b031745.freedev.app/?i=1",
+  "lighthouseVersion": "13.7.0",
+  "formFactor": "mobile",
+  "throttlingMethod": "simulate",
+  "performanceScore": 97,
+  "metrics": {
+    "first-contentful-paint": {
+      "display": "2.0\u00a0s",
+      "numeric": 1950.6180000000004
+    },
+    "largest-contentful-paint": {
+      "display": "2.0\u00a0s",
+      "numeric": 1950.6180000000004
+    },
+    "total-blocking-time": {
+      "display": "70\u00a0ms",
+      "numeric": 70
+    },
+    "cumulative-layout-shift": {
+      "display": "0",
+      "numeric": 0
+    },
+    "speed-index": {
+      "display": "2.0\u00a0s",
+      "numeric": 1950.6180000000004
+    }
+  },
+  "warnings": [
+    "The page may not be loading as expected because your test URL (https://24b031745.freedev.app/) was redirected to https://24b031745.freedev.app/?i=1. Try testing the second URL directly."
+  ],
+  "assetChecks": [
+    {
+      "path": "assets/app.js",
+      "expectedBytes": 2217,
+      "matchingStatus200": true
+    },
+    {
+      "path": "assets/locales.js",
+      "expectedBytes": 21050,
+      "matchingStatus200": true
+    },
+    {
+      "path": "assets/mark.svg",
+      "expectedBytes": 266,
+      "matchingStatus200": true
+    },
+    {
+      "path": "assets/styles.css",
+      "expectedBytes": 10313,
+      "matchingStatus200": true
+    },
+    {
+      "path": "index.html",
+      "expectedBytes": 10077,
+      "matchingStatus200": true
+    }
+  ],
+  "mixedHTTPRequests": [],
+  "scope": "A single independent hosted mobile performance run of this Erzhan site, not a WCAG certification or real-user guarantee. Provider first-visit redirect retained. Asset lengths/statuses are compared, not cryptographic server bytes."
+}

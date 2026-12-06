@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><title>01_Report - Erzhan Beibarys</title><style>body{font:10pt/1.5 "Segoe UI",Arial,sans-serif;color:#14213d;margin:0}h1{font-size:25pt;color:#1648df;line-height:1.1}h2{font-size:19pt;color:#1648df;border-bottom:2px solid #dce6ff;padding-bottom:6pt;margin-top:22pt;break-after:avoid}h3{font-size:13pt;margin-top:16pt;break-after:avoid}h4{break-after:avoid}table{width:100%;border-collapse:collapse;font-size:8pt;margin:10pt 0;table-layout:fixed}td,th{padding:5pt;border:1px solid #cdd8ed;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3ff;text-align:left}tr{break-inside:avoid}thead{display:table-header-group}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5fc;border:1px solid #cdd8ed;padding:9pt;font-size:8pt;line-height:1.4}code{font-family:Consolas,monospace;font-size:.9em}img{display:block;max-width:100%;max-height:220mm;object-fit:contain;margin:12pt auto}a{color:#1648df;overflow-wrap:anywhere}blockquote{border-left:3px solid #1648df;margin-left:0;padding-left:10pt;color:#354563}li{margin-bottom:4pt}p{orphans:3;widows:3}h2{break-before:page}h2:first-of-type{break-before:auto}</style><body><h1>Software Engineering - TSIS #01</h1>
 <p>Erzhan Beibarys | Information Systems | KBTU (shared assignment context; owner confirmation pending) | 6 December 2026</p>
-<p>Status: original trilingual website implemented and locally checked; source publication, hosting account completion, missing personal content and human assessment evidence remain pending. This project uses a new design and separately authored code/content/documentation. No prior student's tests, biography, dialogue or approval are presented as Erzhan's work.</p>
+<p>Status: original trilingual portfolio published at https://24b031745.freedev.app/ with source at https://github.com/ebeibarys/erzhan-portfolio-tsis01. Local checks, hosted browser checks and a new mobile Lighthouse run are recorded. Missing personal content and human assessment evidence remain pending. This project uses a new design and separately authored code/content/documentation. No prior student's tests, biography, dialogue or approval are presented as Erzhan's work.</p>
 <h2>T1. Requirements baseline and Agile plan</h2>
 <h3>Audience, goals, scope and constraints</h3>
 <p>Audience: supervising teacher, classmates and potential collaborators. Visitor goals: identify Erzhan, understand education and experience, read a suitable language, inspect learning direction and find a public contact. Owner goals: learn to review AI-assisted code, publish truthful original work and explain engineering decisions.</p>
@@ -300,7 +300,7 @@
 <td>Must</td>
 <td>GitHub source and free InfinityFree release</td>
 <td>FR-08, NFR-05, NFR-07</td>
-<td>Account setup/publication pending</td>
+<td>Published; hosted evidence recorded</td>
 </tr>
 <tr>
 <td>BL-10</td>
@@ -807,18 +807,18 @@ docs/ + evidence/ + reports/
 <tr>
 <td>TC-16</td>
 <td>Hosted HTTPS, path case, all assets, all locales/anchors/lab, mixed content, fresh first visit, storage and provider challenge.</td>
-<td>AC-15; PENDING</td>
+<td>AC-15; hosted browser checks recorded</td>
 </tr>
 <tr>
 <td>TC-17</td>
 <td>Hosted mobile Lighthouse, date/version/device/score and raw report; target &gt;=90 or record exception.</td>
-<td>AC-16; PENDING</td>
+<td>AC-16; hosted mobile benchmark recorded</td>
 </tr>
 </tbody>
 </table>
 <p>Known limits: both tested browsers use Chromium; no Safari/Firefox or physical mobile device run is claimed. Axe has manual-review contrast items for the decorative diagram. Passing automation does not establish WCAG conformance. No other-person feedback, teacher checkpoint or hosted check is invented.</p>
 <h3>Actual local results</h3>
-<p>Recorded at 2026-12-06T15:47:25.965Z: 50 passing assertions, 0 failures across Edge and Chrome. Raw evidence: evidence/tests.json; six full-page local screenshots in evidence/.</p>
+<p>Recorded at 2026-12-06T15:47:25.965Z: 50 passing assertions, 0 failures across Edge and Chrome. Raw evidence: evidence/tests.json; six full-page local screenshots in evidence/. Separate hosted evidence consists of six viewport screenshots, not full-page captures.</p>
 <p>Initial six axe scans reported a label/content/name mismatch on each language button. After the label fix six repeated scans have zero selected WCAG 2.1 A/AA violations; three incomplete contrast nodes per scan still need human review. Before and after JSON are retained. The first preview also exposed a CDN-reset typography defect, corrected by explicit components-layer heading styling. Flow motion was shortened to one four-second pass. No hosted score or another-person result is borrowed from the prior website.</p>
 <p>Threat model: public read-only static site, no authentication or private assets. Assets: source integrity, truthful public information and visitor privacy. Adversaries: malicious input if future forms are added; compromised hosting/Git account or CDN; accidental publication of private content. Trust boundaries: browser to InfinityFree/jsDelivr, browser to external GitHub, optional browser storage. The walkthrough does not cross a network boundary.</p>
 <ul>
@@ -831,14 +831,14 @@ docs/ + evidence/ + reports/
 <li>[x] Same-tab HTTPS external links; no window.opener interaction.</li>
 <li>[x] CDN version pinned, local CSS fallback present. Pinning is not a cryptographic integrity guarantee; CDN compromise is residual risk.</li>
 <li>[x] Provider browser-check cookie/JavaScript and CDN requests disclosed. No claim of a cookie-free host.</li>
-<li>[ ] Validate hosted TLS and absence of mixed content on this project's final URL.</li>
+<li>[x] HTTPS portfolio opened successfully without bypassing warnings; Lighthouse recorded no HTTP resource requests. This is observed launch evidence, not an exhaustive TLS audit.</li>
 <li>[ ] Confirm owner-approved public facts and translations, including ID-bearing subdomain disclosure.</li>
 <li>[ ] Review hosting account security manually; never export secrets into the repo.</li>
 </ul>
 <p>Response: if private content or a compromised file appears, unpublish/replace the affected files, rotate compromised credentials through the account holder, restore a reviewed Git version and record the incident without exposing secrets. Only dist contents are uploaded to htdocs; report/source/evidence archives stay outside the website root.</p>
 <h2>T7. Repository, AI workflow and code review</h2>
-<p>Repository target: https://github.com/ebeibarys/erzhan-portfolio-tsis01. The selected account ebeibarys was observed after manual sign-in. Publication must be verified separately; a planned URL is not proof of upload. README contains local setup, structure, AI assistance, privacy and deployment instructions. AGENTS.md forbids fabricated facts/evidence and describes safe changes.</p>
-<p>AI use: requirements -&gt; independent visual concept -&gt; semantic implementation -&gt; dictionary/state behaviour -&gt; executable checks -&gt; in-process review/fixes -&gt; documented handoff. Prompts and outputs must be evaluated, not simply accepted. docs/ai-workflow.md and 03_AI_Evidence document partial actual visible exchanges and explicit gaps. At least six full genuine exchanges with personal evaluations are still required; excerpt records and unexecuted prompt templates do not satisfy this requirement. No independent review agent was used.</p>
+<p>Published source repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01. The selected account ebeibarys was observed after manual sign-in. The source was pushed successfully with the friend's Git account. The deployed code commit is c3f9bee045a092feb66489b2016a0330bfc18879. Later report-only commits do not change the deployed dist bytes. README contains local setup, structure, AI assistance, privacy and deployment instructions. AGENTS.md forbids fabricated facts/evidence and describes safe changes.</p>
+<p>AI use: requirements -&gt; independent visual concept -&gt; semantic implementation -&gt; dictionary/state behaviour -&gt; executable checks -&gt; in-process review/fixes -&gt; documented handoff. Prompts and outputs must be evaluated, not simply accepted. docs/ai-workflow.md and 03_AI_Evidence include two completed full visible-message turns plus an ongoing deployment turn, with explicit redactions. The six-exchange minimum remains open. At least six full genuine exchanges with personal evaluations are still required; excerpt records and unexecuted prompt templates do not satisfy this requirement. No independent review agent was used.</p>
 <p>This review was carried out in the same AI-assisted development session. It is not an independent agent or a teacher approval. Findings are grounded in observed code or actual test output.</p>
 <table>
 <thead>
@@ -898,7 +898,7 @@ git push -u origin main
 </code></pre>
 <p>Do not commit secrets or use another student's Git author/account for this repository. A single AI doing its own review must be described as in-process review, not independent agent approval. If an independent agent review is later required, preserve its actual prompt/output and disclose it separately.</p>
 <h2>T8. Deployment, launch evidence and reflection</h2>
-<p>Status: signed into the friend's separate account. Requested free subdomain 24b031745.freedev.app passed the availability check. Hosting account password/account creation still requires account-holder action; no upload or live launch is claimed here.</p>
+<p>Status: published on the friend's free InfinityFree account at https://24b031745.freedev.app/. The account holder completed credential creation manually. Upload used File Manager -&gt; htdocs -&gt; Upload &amp; Unzip and contained only five committed dist files (43,923 bytes). Verified at 2026-12-06T15:53:51.272Z UTC; deployed code commit c3f9bee045a092feb66489b2016a0330bfc18879. Provider files were retained; reports/evidence were not uploaded to htdocs.</p>
 <ol>
 <li>In InfinityFree select the free $0 plan. Keep the requested free subdomain; do not buy a domain or premium service.</li>
 <li>The account holder completes hosting-password creation and any service agreement/CAPTCHA. Passwords/codes must stay in the provider UI.</li>
@@ -928,5 +928,11 @@ git push -u origin main
 <p>Final word count: [fill after writing]. Student approval/date: [pending]. Teacher feedback reference: [pending]. Avoid claiming you wrote or personally tested something you did not do.</p>
 <h3>Submission readiness</h3>
 <p>Prepared: independent static source, three languages, original artwork/layout, baseline and two-iteration backlog, content inventory, three UML sources/renders, accessibility/security/test plans, real local test/scan evidence, review and deployment instructions.</p>
-<p>Pending: owner-confirmed courses/achievements/KBTU/school wording, human translation/accessibility/usability review, two real supervision checkpoints, at least six full authentic AI exchanges with personal evaluations, 400-600 word student reflection, source publication verification and hosted/performance evidence. The assignment is not represented as fully complete while these remain open.</p>
-<p>References: <a href="https://www.w3.org/TR/WCAG21/">WCAG 2.1</a>; <a href="https://tailwindcss.com/docs/installation/play-cdn">Tailwind Play CDN</a> (development-oriented distribution); <a href="https://dash.infinityfree.com/">InfinityFree dashboard</a>. Consulted 6 December 2026.</p></body></html>
+<p>Pending: owner-confirmed courses/achievements/KBTU/school wording, human translation/accessibility/usability review, two real supervision checkpoints, at least six full authentic AI exchanges with personal evaluations, 400-600 word student reflection, owner approval of the final submission. Source publication and hosted/performance evidence are now recorded. The assignment is not represented as fully complete while these remain open.</p>
+<p>References: <a href="https://www.w3.org/TR/WCAG21/">WCAG 2.1</a>; <a href="https://tailwindcss.com/docs/installation/play-cdn">Tailwind Play CDN</a> (development-oriented distribution); <a href="https://dash.infinityfree.com/">InfinityFree dashboard</a>. Consulted 6 December 2026.</p>
+<h3>Recorded hosted verification and launch evidence</h3>
+<p>The site opened over HTTPS and initially redirected to ?i=1 for the hosting provider's first-visit browser check. All 12 language/width cases passed at actual widths 320, 375, 768 and 1440 CSS px. Nine lab states showed the corresponding selected state and translated explanation. Four anchor links, preserved hash/button focus during language switching, reload persistence and skip-link-to-main focus passed. Browser console capture was empty during these checks.</p>
+<p>Six hosted viewport screenshots are saved in evidence/hosted/ (375/1440 x 1000, all three languages). They are distinct from the six local full-page captures. Automated UI checks are not another-person or screen-reader tests.</p>
+<p>Independent mobile Lighthouse: 97/100 performance; FCP 2.0 s, LCP 2.0 s, total blocking time 70 ms, CLS 0. Raw JSON/HTML and performance-summary.json record version, run date, emulation/throttling and the provider redirect warning. This is one lab measurement, not a real-user guarantee. All five initial website asset response lengths/statuses were compared against the deployment manifest; server-side cryptographic comparison was not performed. No HTTP mixed-content resource was recorded.</p>
+<p><img alt="Hosted desktop English view" src="../evidence/hosted/desktop-en.png" /></p>
+<p><img alt="Hosted mobile Kazakh view" src="../evidence/hosted/mobile-kk.png" /></p></body></html>

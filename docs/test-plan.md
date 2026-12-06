@@ -19,7 +19,9 @@ Scope: Chromium-based Edge and Chrome locally; three languages and four widths. 
 | TC-13 | axe selected WCAG 2.1 A/AA rules, all locales at 375/1440. | AC-14 |
 | TC-14 | Another person: find education, change to Kazakh, find GitHub; record completion/time/difficulties. | AC-13; PENDING |
 | TC-15 | Manual screen reader, 200% text resize, 320px reflow, text-spacing override, contrast and focus visibility/obscuration. | AC-14; PENDING |
-| TC-16 | Hosted HTTPS, path case, all assets, all locales/anchors/lab, mixed content, fresh first visit, storage and provider challenge. | AC-15; PENDING |
-| TC-17 | Hosted mobile Lighthouse, date/version/device/score and raw report; target >=90 or record exception. | AC-16; PENDING |
+| TC-16 | Hosted HTTPS, path case, all assets, all locales/anchors/lab, mixed content, fresh first visit, storage and provider challenge. | AC-15; hosted browser checks recorded |
+| TC-17 | Hosted mobile Lighthouse, date/version/device/score and raw report; target >=90 or record exception. | AC-16; benchmark recorded |
 
 Known limits: both tested browsers use Chromium; no Safari/Firefox or physical mobile device run is claimed. Axe has manual-review contrast items for the decorative diagram. Passing automation does not establish WCAG conformance. No other-person feedback, teacher checkpoint or hosted check is invented.
+
+Hosted verification: 12 viewport/locale cases; nine lab states; four anchors; hash/focus preservation; locale reload; keyboard skip-link transition. Single mobile Lighthouse 97/100; full conditions, raw outputs and redirect warning retained. These do not replace human testing.

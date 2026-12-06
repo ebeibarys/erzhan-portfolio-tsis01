@@ -1,8 +1,13 @@
 Software Engineering - TSIS #01
 Author: Erzhan Beibarys
-Intended free website: https://24b031745.freedev.app/ (launch not yet verified)
-Intended repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01 (publication not yet verified)
-Authentication: none; no test credentials.
-Status: original static website implemented; local checks recorded. Hosting account creation/password needs the account holder. No hosted performance score is claimed.
-Known gaps: courses/achievements and owner fact/translation review; manual accessibility/another-person tasks; real teacher checkpoints; six full genuine AI exchanges and evaluations; student-authored 400-600 word reflection. See report.
-Only dist contents belong in htdocs. No credentials/private media are included.
+Live HTTPS website: https://24b031745.freedev.app/
+Public repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01
+Deployed website code commit: c3f9bee045a092feb66489b2016a0330bfc18879
+Hosted checks recorded UTC: 2026-12-06T15:53:51.272Z
+Authentication: none; no test credentials required.
+
+Observed: 50 local automated assertions passed in Edge/Chrome; six post-fix axe scans with zero selected WCAG 2.1 A/AA violations; 12 hosted locale/width cases, nine translated walkthrough states, section navigation, language persistence and skip-link focus checked. Mobile Lighthouse performance 97/100, LCP 2.0 s, TBT 70 ms, CLS 0; single independent run, provider redirect warning retained.
+
+Human/content requirements remain pending: completed subjects/achievements and KBTU/school wording confirmation; personal translation/AI evaluation; manual accessibility and another-person usability; real teacher checkpoints; minimum six full genuine AI exchanges (two completed turns and an ongoing turn currently preserved); 400-600 word student reflection. No teacher approval or feedback is invented.
+
+Provider may require JavaScript/cookie on first visit. Tailwind browser CDN is development-oriented. Only dist contents are hosted; source/report/evidence are kept outside htdocs. No credentials/private photos/grades are included.

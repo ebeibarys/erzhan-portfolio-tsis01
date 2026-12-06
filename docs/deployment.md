@@ -1,6 +1,6 @@
 # Free InfinityFree deployment and launch record
 
-Status: signed into the friend's separate account. Requested free subdomain 24b031745.freedev.app passed the availability check. Hosting account password/account creation still requires account-holder action; no upload or live launch is claimed here.
+Status: published on the friend's free InfinityFree account at https://24b031745.freedev.app/. The account holder completed credential creation manually. Upload used File Manager -> htdocs -> Upload & Unzip and contained only five committed dist files (43,923 bytes). Verified at 2026-12-06T15:53:51.272Z UTC; deployed code commit c3f9bee045a092feb66489b2016a0330bfc18879. Provider files were retained; reports/evidence were not uploaded to htdocs.
 
 1. In InfinityFree select the free $0 plan. Keep the requested free subdomain; do not buy a domain or premium service.
 2. The account holder completes hosting-password creation and any service agreement/CAPTCHA. Passwords/codes must stay in the provider UI.

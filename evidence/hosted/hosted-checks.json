@@ -1,0 +1,295 @@
+{
+  "checkedAtUTC": "2026-12-06T15:53:51.272Z",
+  "sourceCommit": "c3f9bee045a092feb66489b2016a0330bfc18879",
+  "url": "https://24b031745.freedev.app/",
+  "initialObservedURL": "https://24b031745.freedev.app/?i=1",
+  "httpsObserved": true,
+  "layout": [
+    {
+      "requestedWidth": 320,
+      "requestedLang": "en",
+      "anchors": true,
+      "description": "Personal portfolio of Erzhan Beibarys, a KBTU Information Systems student interested in backend development, gaming and learning.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "en",
+      "overflow": false,
+      "selected": "en",
+      "title": "Erzhan Beibarys | Information Systems & Backend",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "requestedWidth": 320,
+      "requestedLang": "kk",
+      "anchors": true,
+      "description": "Erzhan Beibarys жеке портфолиосы: KBTU Ақпараттық жүйелер студенті, backend әзірлеуге, ойындарға және оқуға қызығады.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "kk",
+      "overflow": false,
+      "selected": "kk",
+      "title": "Erzhan Beibarys | Ақпараттық жүйелер және Backend",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "requestedWidth": 320,
+      "requestedLang": "ru",
+      "anchors": true,
+      "description": "Личное портфолио Erzhan Beibarys: студент KBTU по специальности «Информационные системы», интерес к backend-разработке, играм и обучению.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "ru",
+      "overflow": false,
+      "selected": "ru",
+      "title": "Erzhan Beibarys | Информационные системы и Backend",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "requestedWidth": 375,
+      "requestedLang": "en",
+      "anchors": true,
+      "description": "Personal portfolio of Erzhan Beibarys, a KBTU Information Systems student interested in backend development, gaming and learning.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "en",
+      "overflow": false,
+      "selected": "en",
+      "title": "Erzhan Beibarys | Information Systems & Backend",
+      "width": 375,
+      "pass": true
+    },
+    {
+      "requestedWidth": 375,
+      "requestedLang": "kk",
+      "anchors": true,
+      "description": "Erzhan Beibarys жеке портфолиосы: KBTU Ақпараттық жүйелер студенті, backend әзірлеуге, ойындарға және оқуға қызығады.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "kk",
+      "overflow": false,
+      "selected": "kk",
+      "title": "Erzhan Beibarys | Ақпараттық жүйелер және Backend",
+      "width": 375,
+      "pass": true
+    },
+    {
+      "requestedWidth": 375,
+      "requestedLang": "ru",
+      "anchors": true,
+      "description": "Личное портфолио Erzhan Beibarys: студент KBTU по специальности «Информационные системы», интерес к backend-разработке, играм и обучению.",
+      "emptyText": false,
+      "headingSize": "44px",
+      "lang": "ru",
+      "overflow": false,
+      "selected": "ru",
+      "title": "Erzhan Beibarys | Информационные системы и Backend",
+      "width": 375,
+      "pass": true
+    },
+    {
+      "requestedWidth": 768,
+      "requestedLang": "en",
+      "anchors": true,
+      "description": "Personal portfolio of Erzhan Beibarys, a KBTU Information Systems student interested in backend development, gaming and learning.",
+      "emptyText": false,
+      "headingSize": "48px",
+      "lang": "en",
+      "overflow": false,
+      "selected": "en",
+      "title": "Erzhan Beibarys | Information Systems & Backend",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "requestedWidth": 768,
+      "requestedLang": "kk",
+      "anchors": true,
+      "description": "Erzhan Beibarys жеке портфолиосы: KBTU Ақпараттық жүйелер студенті, backend әзірлеуге, ойындарға және оқуға қызығады.",
+      "emptyText": false,
+      "headingSize": "48px",
+      "lang": "kk",
+      "overflow": false,
+      "selected": "kk",
+      "title": "Erzhan Beibarys | Ақпараттық жүйелер және Backend",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "requestedWidth": 768,
+      "requestedLang": "ru",
+      "anchors": true,
+      "description": "Личное портфолио Erzhan Beibarys: студент KBTU по специальности «Информационные системы», интерес к backend-разработке, играм и обучению.",
+      "emptyText": false,
+      "headingSize": "48px",
+      "lang": "ru",
+      "overflow": false,
+      "selected": "ru",
+      "title": "Erzhan Beibarys | Информационные системы и Backend",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "requestedWidth": 1440,
+      "requestedLang": "en",
+      "anchors": true,
+      "description": "Personal portfolio of Erzhan Beibarys, a KBTU Information Systems student interested in backend development, gaming and learning.",
+      "emptyText": false,
+      "headingSize": "80.64px",
+      "lang": "en",
+      "overflow": false,
+      "selected": "en",
+      "title": "Erzhan Beibarys | Information Systems & Backend",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "requestedWidth": 1440,
+      "requestedLang": "kk",
+      "anchors": true,
+      "description": "Erzhan Beibarys жеке портфолиосы: KBTU Ақпараттық жүйелер студенті, backend әзірлеуге, ойындарға және оқуға қызығады.",
+      "emptyText": false,
+      "headingSize": "80.64px",
+      "lang": "kk",
+      "overflow": false,
+      "selected": "kk",
+      "title": "Erzhan Beibarys | Ақпараттық жүйелер және Backend",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "requestedWidth": 1440,
+      "requestedLang": "ru",
+      "anchors": true,
+      "description": "Личное портфолио Erzhan Beibarys: студент KBTU по специальности «Информационные системы», интерес к backend-разработке, играм и обучению.",
+      "emptyText": false,
+      "headingSize": "80.64px",
+      "lang": "ru",
+      "overflow": false,
+      "selected": "ru",
+      "title": "Erzhan Beibarys | Информационные системы и Backend",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "lab": [
+    {
+      "lang": "en",
+      "step": "Client",
+      "body": "A client asks for something. In a real backend, the server identifies the route and checks whether the request is valid.",
+      "live": "polite",
+      "selected": "Client",
+      "title": "Start with a request"
+    },
+    {
+      "lang": "en",
+      "step": "Logic",
+      "body": "Application logic decides what should happen. A real service may check permissions, validate data and communicate with a database.",
+      "live": "polite",
+      "selected": "Logic",
+      "title": "Apply the rules"
+    },
+    {
+      "lang": "en",
+      "step": "Data",
+      "body": "The server sends a result or an understandable error. This diagram is conceptual; no real server or database is connected here.",
+      "live": "polite",
+      "selected": "Data",
+      "title": "Return a clear response"
+    },
+    {
+      "lang": "kk",
+      "step": "Client",
+      "body": "Клиент бір нәрсені сұрайды. Нақты backend ішінде сервер маршрутты анықтап, сұраудың дұрыстығын тексереді.",
+      "live": "polite",
+      "selected": "Client",
+      "title": "Бәрі сұраудан басталады"
+    },
+    {
+      "lang": "kk",
+      "step": "Logic",
+      "body": "Қолданба логикасы не істеу керегін шешеді. Нақты сервис рұқсаттарды тексеріп, деректерді тексеріп, дерекқорға жүгіне алады.",
+      "live": "polite",
+      "selected": "Logic",
+      "title": "Ережелерді қолдану"
+    },
+    {
+      "lang": "kk",
+      "step": "Data",
+      "body": "Сервер нәтиже немесе түсінікті қате қайтарады. Бұл — шартты сызба: мұнда нақты сервер мен дерекқор қосылмаған.",
+      "live": "polite",
+      "selected": "Data",
+      "title": "Түсінікті жауап қайтару"
+    },
+    {
+      "lang": "ru",
+      "step": "Client",
+      "body": "Клиент запрашивает что-то. В настоящем backend сервер определяет маршрут и проверяет корректность запроса.",
+      "live": "polite",
+      "selected": "Client",
+      "title": "Всё начинается с запроса"
+    },
+    {
+      "lang": "ru",
+      "step": "Logic",
+      "body": "Логика приложения определяет дальнейшие действия. Настоящий сервис может проверять права, валидировать данные и обращаться к базе.",
+      "live": "polite",
+      "selected": "Logic",
+      "title": "Применить правила"
+    },
+    {
+      "lang": "ru",
+      "step": "Data",
+      "body": "Сервер возвращает результат или понятную ошибку. Эта схема условная: реальный сервер и база данных здесь не подключены.",
+      "live": "polite",
+      "selected": "Data",
+      "title": "Вернуть понятный ответ"
+    }
+  ],
+  "navigation": [
+    {
+      "anchor": "profile",
+      "hash": "#profile",
+      "overflow": false
+    },
+    {
+      "anchor": "learning",
+      "hash": "#learning",
+      "overflow": false
+    },
+    {
+      "anchor": "lab",
+      "hash": "#lab",
+      "overflow": false
+    },
+    {
+      "anchor": "contact",
+      "hash": "#contact",
+      "overflow": false
+    }
+  ],
+  "context": {
+    "focus": "kk",
+    "hash": "#contact"
+  },
+  "persistence": {
+    "hash": "#contact",
+    "lang": "kk"
+  },
+  "keyboard": {
+    "before": {
+      "className": "skip",
+      "outlineStyle": "solid",
+      "text": "Skip to main content",
+      "top": 16
+    },
+    "after": {
+      "focusId": "main",
+      "hash": "#main"
+    }
+  },
+  "screenshots": "Six viewport screenshots, 375px and 1440px, 1000px high, all languages. Not full-page.",
+  "limits": "No server-side cryptographic asset comparison or human screen-reader/usability review is claimed."
+}

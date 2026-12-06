@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "c3f9bee045a092feb66489b2016a0330bfc18879",
+  "url": "https://24b031745.freedev.app/",
+  "status": "Published on free InfinityFree; hosted browser checks and Lighthouse recorded.",
+  "files": [
+    {
+      "path": "assets/app.js",
+      "bytes": 2217,
+      "sha256": "4edb1a7dd2a5fa166c29feae3a1b97c461762af9698541d0112d698d8db1395a"
+    },
+    {
+      "path": "assets/locales.js",
+      "bytes": 21050,
+      "sha256": "db98bff5bbe1631edc7caeed6debbed19bf23f8ab0407f028d9bf4be4f3d8e4f"
+    },
+    {
+      "path": "assets/mark.svg",
+      "bytes": 266,
+      "sha256": "0d12360daadfc42981f38f34e2ebe1c28aeb8ad611897f15dbef54bfd6d138a0"
+    },
+    {
+      "path": "assets/styles.css",
+      "bytes": 10313,
+      "sha256": "c36adf4b8293885afb90ffac8958c4108358f040992aee9f29849392007aec7f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10077,
+      "sha256": "dc9a4b531639634981c3a7703e408413fc23b4294c2fd32187b6d25ead624c1e"
+    }
+  ],
+  "verifiedAtUTC": "2026-12-06T15:53:51.272Z"
+}

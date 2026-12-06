@@ -11,7 +11,7 @@ Threat model: public read-only static site, no authentication or private assets.
 - [x] Same-tab HTTPS external links; no window.opener interaction.
 - [x] CDN version pinned, local CSS fallback present. Pinning is not a cryptographic integrity guarantee; CDN compromise is residual risk.
 - [x] Provider browser-check cookie/JavaScript and CDN requests disclosed. No claim of a cookie-free host.
-- [ ] Validate hosted TLS and absence of mixed content on this project's final URL.
+- [x] Successfully opened HTTPS portfolio without bypassing warnings; Lighthouse recorded no HTTP resource requests. No exhaustive TLS audit is claimed.
 - [ ] Confirm owner-approved public facts and translations, including ID-bearing subdomain disclosure.
 - [ ] Review hosting account security manually; never export secrets into the repo.
 

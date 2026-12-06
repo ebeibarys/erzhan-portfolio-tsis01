@@ -4,9 +4,9 @@ Original light/cobalt portfolio for the Software Engineering TSIS #01 assignment
 
 Public profile: https://github.com/ebeibarys
 
-Intended repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01
+Published source repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01
 
-Intended free hosting: https://24b031745.freedev.app/ (not a verified launch until launch evidence is recorded).
+Live free hosting: https://24b031745.freedev.app/. Hosted language/width/navigation/lab/keyboard checks and a mobile performance run are in evidence/hosted/.
 
 ## Structure
 
@@ -40,4 +40,7 @@ Create a free InfinityFree account; upload only dist CONTENTS into htdocs, verif
 
 ## Work remaining
 
-Confirm KBTU/school wording, completed subjects, achievements and all translations; record two real supervision checkpoints, another-person usability/manual accessibility checks, six full genuine AI exchanges with personal evaluations, a student-authored 400-600 word reflection, and actual hosted/performance evidence. Missing claims are omitted, not fabricated. See docs/owner-confirmation.md.
+Confirm KBTU/school wording, completed subjects, achievements and all translations; record two real supervision checkpoints, another-person usability/manual accessibility checks, six full genuine AI exchanges with personal evaluations, a student-authored 400-600 word reflection, and owner approval of the final submission. Hosted checks/performance are recorded; the coursework human-evidence gaps remain explicit. Missing claims are omitted, not fabricated. See docs/owner-confirmation.md.
+
+
+Launch: 12 hosted language/width cases passed, nine translated lab states, anchors, persistence and keyboard skip-link checked. Mobile Lighthouse performance: 97/100 (single independent run; provider redirect warning retained). Source code commit: c3f9bee045a092feb66489b2016a0330bfc18879.
