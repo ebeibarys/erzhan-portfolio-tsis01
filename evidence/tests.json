@@ -1,0 +1,257 @@
+{
+  "checkedAtUTC": "2026-12-06T15:47:25.965Z",
+  "url": "http://127.0.0.1:4174/",
+  "results": [
+    {
+      "browser": "msedge",
+      "id": "TC-01",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-02",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-03-en",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-en-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-en-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-en-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-en-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-03-kk",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-kk-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-kk-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-kk-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-kk-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-03-ru",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-ru-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-ru-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-ru-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-04-ru-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-05",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-06",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-07",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-08",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-09",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-10",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-11",
+      "result": "PASS"
+    },
+    {
+      "browser": "msedge",
+      "id": "TC-12",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-01",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-02",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-03-en",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-en-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-en-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-en-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-en-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-03-kk",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-kk-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-kk-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-kk-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-kk-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-03-ru",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-ru-320",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-ru-375",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-ru-768",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-04-ru-1440",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-05",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-06",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-07",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-08",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-09",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-10",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-11",
+      "result": "PASS"
+    },
+    {
+      "browser": "chrome",
+      "id": "TC-12",
+      "result": "PASS"
+    }
+  ],
+  "note": "Local automated checks only. Human usability, screen-reader and teacher feedback remain pending. No hosted launch or Lighthouse claim is implied."
+}

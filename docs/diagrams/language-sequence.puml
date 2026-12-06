@@ -1,0 +1,34 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam ArrowColor #1648df
+skinparam componentBackgroundColor #edf3ff
+skinparam usecaseBackgroundColor #edf3ff
+skinparam dpi 150
+title Erzhan portfolio - language and walkthrough interaction
+actor Visitor
+participant "Language button" as Button
+participant "app.js" as App
+participant "locales.js" as Copy
+participant "DOM + metadata" as DOM
+database "localStorage" as Store
+Visitor -> Button : choose locale
+Button -> App : switchLanguage(value)
+App -> App : allow supported locale or use en
+App -> Copy : read dictionary
+Copy --> App : text and accessible labels
+App -> DOM : update textContent, title, description, lang
+App -> DOM : keep selected request step; update its text
+App -> DOM : set locale and step aria-pressed
+App -> Store : try set locale
+alt storage available
+ Store --> App : preference saved
+else storage blocked
+ Store --> App : exception caught; page remains usable
+end
+note over Button,DOM : No navigation/reload is triggered.\nSection hash and button focus are preserved.
+Visitor -> App : select Receive / Process / Respond
+App -> DOM : update polite live-region explanation
+note right of DOM : No request is sent to an API.
+@enduml

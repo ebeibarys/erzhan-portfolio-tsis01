@@ -1,0 +1,35 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam ArrowColor #1648df
+skinparam componentBackgroundColor #edf3ff
+skinparam usecaseBackgroundColor #edf3ff
+skinparam dpi 150
+title Erzhan portfolio - component architecture
+left to right direction
+actor Visitor
+node "Visitor browser" {
+ component "index.html\nsemantic English fallback" as HTML
+ component "styles.css\nresponsive design + motion" as CSS
+ component "locales.js\nen / kk / ru dictionaries" as Copy
+ component "app.js\nlanguage + walkthrough state" as App
+ database "Optional localStorage\nlocale only" as Store
+}
+node "InfinityFree free hosting" {
+ artifact "htdocs: static dist files" as Host
+}
+cloud "jsDelivr\nTailwind browser CDN" as CDN
+cloud "Public GitHub\nprofile and repository" as GitHub
+Visitor --> HTML
+Host --> HTML : HTTPS files
+HTML --> CSS
+HTML --> App
+App --> Copy : reads copy
+App --> HTML : textContent + metadata
+App --> Store : safe get / set
+CDN --> HTML : optional framework reset
+HTML --> GitHub : external links
+note bottom of Host : Provider may require a first-visit\nJavaScript browser verification cookie.
+note bottom of App : Walkthrough state is in memory.\nNo backend, authentication or input submission.
+@enduml

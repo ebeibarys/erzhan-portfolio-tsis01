@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06T15:42:10.520Z",
+  "scope": "Selected WCAG 2.1 A/AA rules; not a conformance certification.",
+  "results": [
+    {
+      "width": 375,
+      "lang": "en",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 375,
+      "lang": "kk",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 375,
+      "lang": "ru",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "lang": "kk",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "lang": "ru",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "passes": 25
+    }
+  ]
+}

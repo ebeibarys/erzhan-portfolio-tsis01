@@ -1,0 +1,932 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>01_Report - Erzhan Beibarys</title><style>body{font:10pt/1.5 "Segoe UI",Arial,sans-serif;color:#14213d;margin:0}h1{font-size:25pt;color:#1648df;line-height:1.1}h2{font-size:19pt;color:#1648df;border-bottom:2px solid #dce6ff;padding-bottom:6pt;margin-top:22pt;break-after:avoid}h3{font-size:13pt;margin-top:16pt;break-after:avoid}h4{break-after:avoid}table{width:100%;border-collapse:collapse;font-size:8pt;margin:10pt 0;table-layout:fixed}td,th{padding:5pt;border:1px solid #cdd8ed;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3ff;text-align:left}tr{break-inside:avoid}thead{display:table-header-group}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5fc;border:1px solid #cdd8ed;padding:9pt;font-size:8pt;line-height:1.4}code{font-family:Consolas,monospace;font-size:.9em}img{display:block;max-width:100%;max-height:220mm;object-fit:contain;margin:12pt auto}a{color:#1648df;overflow-wrap:anywhere}blockquote{border-left:3px solid #1648df;margin-left:0;padding-left:10pt;color:#354563}li{margin-bottom:4pt}p{orphans:3;widows:3}h2{break-before:page}h2:first-of-type{break-before:auto}</style><body><h1>Software Engineering - TSIS #01</h1>
+<p>Erzhan Beibarys | Information Systems | KBTU (shared assignment context; owner confirmation pending) | 6 December 2026</p>
+<p>Status: original trilingual website implemented and locally checked; source publication, hosting account completion, missing personal content and human assessment evidence remain pending. This project uses a new design and separately authored code/content/documentation. No prior student's tests, biography, dialogue or approval are presented as Erzhan's work.</p>
+<h2>T1. Requirements baseline and Agile plan</h2>
+<h3>Audience, goals, scope and constraints</h3>
+<p>Audience: supervising teacher, classmates and potential collaborators. Visitor goals: identify Erzhan, understand education and experience, read a suitable language, inspect learning direction and find a public contact. Owner goals: learn to review AI-assisted code, publish truthful original work and explain engineering decisions.</p>
+<p>In scope: one static page with profile, generic school, barista experience, gaming, backend learning direction, self-reported intermediate level, future goal, public GitHub, privacy note and conceptual request walkthrough. Three complete dictionaries share stable section anchors. KBTU follows the shared assignment context; owner must confirm it.</p>
+<p>Constraints: free InfinityFree/subdomain only; HTML5, Tailwind CDN, local CSS and vanilla JS; no purchases; all documentation/code identifiers English, site copy en/kk/ru. No private photos, grades, documents, address, phone or account details. The student identifier is absent from body content; using it as the requested subdomain makes it visible in the URL.</p>
+<p>Exclusions: real backend/database, authentication, private media, uploads, forms, tracking, commerce, employment details, invented projects/awards and unconfirmed course lists. The backend illustration is an educational browser-only model. Missing required personal content is a tracked gap, not grounds to invent it.</p>
+<p>Risks: unconfirmed courses/awards and official school wording; imperfect translations; accidental disclosure through domain/source; CDN failure/reset conflict; provider first-visit JS/cookie/caching; delayed account setup; missing supervision/human tests. Mitigations: owner-confirmation log, local style fallback, safe text updates/storage, explicit provider disclosure, real test evidence, separate htdocs package and honest pending status.</p>
+<h3>Functional requirements</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Acceptance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FR-01</td>
+<td>Present Erzhan Beibarys and a truthful introduction.</td>
+<td>Must</td>
+<td>AC-01</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>Present KBTU, Information Systems and the generic school name; flag official wording for owner confirmation.</td>
+<td>Must</td>
+<td>AC-02</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>Present gaming and supplied barista work experience without employer, dates or invented claims.</td>
+<td>Must</td>
+<td>AC-03</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>Present intermediate level, backend interest and ambition to become a good programmer; distinguish plans from completed work.</td>
+<td>Must</td>
+<td>AC-04</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>Translate content, metadata, document language and accessible section labels fully into English, Kazakh and Russian.</td>
+<td>Must</td>
+<td>AC-05</td>
+</tr>
+<tr>
+<td>FR-06</td>
+<td>Remember only a supported language preference where storage works; tolerate blocked/corrupt storage.</td>
+<td>Should</td>
+<td>AC-06</td>
+</tr>
+<tr>
+<td>FR-07</td>
+<td>Provide section navigation, skip link and back-to-top.</td>
+<td>Must</td>
+<td>AC-07</td>
+</tr>
+<tr>
+<td>FR-08</td>
+<td>Provide public GitHub contact and repository links; no private contact details.</td>
+<td>Must</td>
+<td>AC-08</td>
+</tr>
+<tr>
+<td>FR-09</td>
+<td>Offer a three-step educational request walkthrough, explicitly browser-only with no backend.</td>
+<td>Could</td>
+<td>AC-09</td>
+</tr>
+<tr>
+<td>FR-10</td>
+<td>Explain locale storage, hosting browser checks, external links and CDN requests.</td>
+<td>Must</td>
+<td>AC-10</td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>Add truthful completed subjects and achievements after owner confirmation, or an owner-approved explicit none statement.</td>
+<td>Must; blocked</td>
+<td>AC-11</td>
+</tr>
+</tbody>
+</table>
+<h3>Non-functional requirements</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Quality</th>
+<th>Measurable target</th>
+<th>Acceptance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NFR-01</td>
+<td>Responsiveness</td>
+<td>No document overflow at 320, 375, 768 and 1440 CSS px in all locales.</td>
+<td>AC-12</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>Usability</td>
+<td>Consistent section order, native controls, selected locale/step visible; another person completes 3 tasks unassisted.</td>
+<td>AC-13</td>
+</tr>
+<tr>
+<td>NFR-03</td>
+<td>Accessibility</td>
+<td>Target WCAG 2.1 AA: keyboard, focus, names, landmarks, reflow, text spacing, 200% resize, contrast and reduced motion. Automated scans alone cannot certify conformance.</td>
+<td>AC-14</td>
+</tr>
+<tr>
+<td>NFR-04</td>
+<td>Privacy</td>
+<td>No private photos, identifiers in page body, grades, documents, passwords, employer details, analytics or personal contact data.</td>
+<td>AC-10</td>
+</tr>
+<tr>
+<td>NFR-05</td>
+<td>Security</td>
+<td>Valid hosted HTTPS, no mixed content or secrets; no input HTML, login simulation, upload endpoints or form data.</td>
+<td>AC-15</td>
+</tr>
+<tr>
+<td>NFR-06</td>
+<td>Performance</td>
+<td>Own dist assets under 100KB; hosted mobile Lighthouse target at least 90, recorded with conditions or a documented exception. CDN cost is separate.</td>
+<td>AC-16</td>
+</tr>
+<tr>
+<td>NFR-07</td>
+<td>Maintainability</td>
+<td>Separated copy/style/behaviour, equal locale keys, readable instructions, editable UML and meaningful Git commits.</td>
+<td>AC-17</td>
+</tr>
+<tr>
+<td>NFR-08</td>
+<td>Resilience</td>
+<td>Essential local English content/navigation survive disabled JavaScript/CDN; blocked storage cannot stop switching. Provider first-visit JavaScript requirements are disclosed separately.</td>
+<td>AC-18</td>
+</tr>
+</tbody>
+</table>
+<h3>User stories and acceptance criteria</h3>
+<table>
+<thead>
+<tr>
+<th>Story</th>
+<th>User story</th>
+<th>Given / When / Then</th>
+<th>Trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US-01</td>
+<td>As a visitor, I want to identify the author and education.</td>
+<td>AC-01 / AC-02: Given the home page, when I read the introduction and Profile, then Erzhan, KBTU, Information Systems and the supplied generic school appear.</td>
+<td>FR-01, FR-02</td>
+</tr>
+<tr>
+<td>US-02</td>
+<td>As a visitor, I want an accurate picture of experience and interests.</td>
+<td>AC-03: Given Profile, when I read it, then gaming and barista work appear without an invented employer or work dates.</td>
+<td>FR-03</td>
+</tr>
+<tr>
+<td>US-03</td>
+<td>As a mentor, I want learning goals distinguished from proven experience.</td>
+<td>AC-04: Given Learning, when I inspect it, then intermediate level, backend direction and the goal appear; future skills are labelled plans. AC-11: Given confirmed owner information, when courses/achievements are added, then only those facts appear; until then this acceptance remains blocked.</td>
+<td>FR-04, FR-11</td>
+</tr>
+<tr>
+<td>US-04</td>
+<td>As a reader of kk/ru/en, I want the complete page in my language.</td>
+<td>AC-05: Given any section and step, when I choose each locale, then copy, labels, title, description and html.lang change while hash/focus and selected step are preserved. AC-06: Given a supported stored locale, when I reload, then it restores; unsupported/storage-denied cases fall back safely.</td>
+<td>FR-05, FR-06</td>
+</tr>
+<tr>
+<td>US-05</td>
+<td>As a keyboard visitor, I want predictable navigation.</td>
+<td>AC-07: Given the top of the page, when I Tab/Enter, then I can skip to main, follow anchors and return to top with visible focus and no trap.</td>
+<td>FR-07</td>
+</tr>
+<tr>
+<td>US-06</td>
+<td>As a collaborator, I want a public contact method and clear privacy boundaries.</td>
+<td>AC-08: Given Contact, when I open the profile, then it is the intended HTTPS GitHub account. AC-10: Given the note and source, when inspected, then storage/providers are disclosed and prohibited content is absent.</td>
+<td>FR-08, FR-10, NFR-04</td>
+</tr>
+<tr>
+<td>US-07</td>
+<td>As a curious visitor, I want to understand the illustrative request flow.</td>
+<td>AC-09: Given the lab, when I choose Receive/Process/Respond, then one selected state and the matching explanation appear in the active locale, announced politely, with no network request.</td>
+<td>FR-09</td>
+</tr>
+<tr>
+<td>US-08</td>
+<td>As a mobile or assistive-technology visitor, I want usable content.</td>
+<td>AC-12: Given each target width/locale, when rendered, then there is no horizontal document overflow. AC-13: Given a task session, when another person locates education, switches language and finds contact, then all three tasks finish without help. AC-14: Given keyboard/screen-reader/zoom/spacing/contrast checks, when evaluated, then applicable WCAG criteria pass or defects are documented.</td>
+<td>NFR-01 to NFR-03</td>
+</tr>
+<tr>
+<td>US-09</td>
+<td>As the owner, I want a reproducible, secure release.</td>
+<td>AC-15: Given the hosted release/source, when inspected, then valid TLS and no mixed content/secrets are recorded. AC-16: Given source sizes and hosted Lighthouse, when measured, then budget/score meet targets or an exception is recorded. AC-17: Given the repository, when following README, then code/checks/UML can be understood and reproduced. AC-18: Given local JavaScript/CDN/storage failures, when loading, then graceful fallback works; hosted provider differences are documented.</td>
+<td>NFR-05 to NFR-08</td>
+</tr>
+</tbody>
+</table>
+<p>ID convention: FR behaviour; NFR quality; US user goal; AC stable acceptance criterion; BL backlog; TC test; CP supervision; CH change; RV review. Keep IDs stable when requirements change.</p>
+<h3>Two iterations and prioritised backlog</h3>
+<p>Iteration 1: baseline/content boundaries, original composition, semantic fallback and UML. Exit: reviewable source and explicit unconfirmed facts. Iteration 2: multilingual behaviour, interactive walkthrough, responsive/accessibility checks, review, publishing and evidence. Exit: technical checks plus confirmed content, actual hosted evidence and required human records; this exit is not yet fully met. Iterations describe planned and actual development slices, not fabricated teacher meetings.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Iteration</th>
+<th>Priority</th>
+<th>Item</th>
+<th>Trace</th>
+<th>Current status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BL-01</td>
+<td>1</td>
+<td>Must</td>
+<td>Baseline, fact verification, inventory</td>
+<td>FR-01 to FR-04, FR-11</td>
+<td>Implemented baseline; missing facts pending</td>
+</tr>
+<tr>
+<td>BL-02</td>
+<td>1</td>
+<td>Must</td>
+<td>Original white/cobalt layout and original diagrams</td>
+<td>FR-01 to FR-04, NFR-01</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>BL-03</td>
+<td>1</td>
+<td>Must</td>
+<td>Semantic fallback HTML, navigation and privacy</td>
+<td>FR-07, FR-10, NFR-04</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>BL-04</td>
+<td>1</td>
+<td>Must</td>
+<td>Use-case, component and sequence UML</td>
+<td>NFR-07</td>
+<td>Prepared</td>
+</tr>
+<tr>
+<td>BL-05</td>
+<td>2</td>
+<td>Must</td>
+<td>Complete en/kk/ru dictionaries and safe storage</td>
+<td>FR-05, FR-06</td>
+<td>Implemented; human language review pending</td>
+</tr>
+<tr>
+<td>BL-06</td>
+<td>2</td>
+<td>Could</td>
+<td>Browser-only request walkthrough</td>
+<td>FR-09</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>BL-07</td>
+<td>2</td>
+<td>Must</td>
+<td>Responsive, fallback, keyboard and automated accessibility checks</td>
+<td>NFR-01, NFR-03, NFR-08</td>
+<td>Automated checks recorded; human checks pending</td>
+</tr>
+<tr>
+<td>BL-08</td>
+<td>2</td>
+<td>Must</td>
+<td>Review, privacy scan and fixes</td>
+<td>NFR-04, NFR-05</td>
+<td>Label/cascade/motion fixes recorded</td>
+</tr>
+<tr>
+<td>BL-09</td>
+<td>2</td>
+<td>Must</td>
+<td>GitHub source and free InfinityFree release</td>
+<td>FR-08, NFR-05, NFR-07</td>
+<td>Account setup/publication pending</td>
+</tr>
+<tr>
+<td>BL-10</td>
+<td>2</td>
+<td>Must</td>
+<td>Completed subjects and achievements, approved factual wording</td>
+<td>FR-11</td>
+<td>Blocked: owner input</td>
+</tr>
+<tr>
+<td>BL-11</td>
+<td>2</td>
+<td>Must</td>
+<td>Two real supervision checkpoints and another-person task test</td>
+<td>AC-13, AC-14</td>
+<td>Pending human participation</td>
+</tr>
+<tr>
+<td>BL-12</td>
+<td>2</td>
+<td>Must</td>
+<td>Six authentic AI exchanges, personal reflection and launch evidence</td>
+<td>NFR-07</td>
+<td>Partial; never reuse another student's evidence</td>
+</tr>
+</tbody>
+</table>
+<h3>Change log and supervision</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Trigger</th>
+<th>Change</th>
+<th>Evidence / trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CH-01</td>
+<td>New requester instructions</td>
+<td>Separate author, original light/cobalt composition and request-path illustration; no copy of prior student source/evidence.</td>
+<td>Baseline; FR-01 to FR-04</td>
+</tr>
+<tr>
+<td>CH-02</td>
+<td>User clarification: barista is work experience</td>
+<td>Represent as generic experience; omit employer/dates.</td>
+<td>FR-03, inventory</td>
+</tr>
+<tr>
+<td>CH-03</td>
+<td>Preview showed tiny heading after CDN loaded</td>
+<td>Put heading typography in components layer so framework reset cannot overwrite it.</td>
+<td>RV-01, TC-04/TC-11</td>
+</tr>
+<tr>
+<td>CH-04</td>
+<td>Actual initial axe reports</td>
+<td>Accessible names contain visible EN/RU/KK codes.</td>
+<td>RV-02, before/after scan JSON</td>
+</tr>
+<tr>
+<td>CH-05</td>
+<td>In-process motion review</td>
+<td>Stop flow after four seconds; honour reduced motion.</td>
+<td>RV-03, TC-09</td>
+</tr>
+</tbody>
+</table>
+<p>These are requester/development changes, not supervision changes. CP-01/CP-02 are pending; append real teacher-directed change entries only after actual feedback.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Planned review</th>
+<th>Actual date / supervisor feedback</th>
+<th>Resulting change</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP-01</td>
+<td>Baseline, truthful content, originality and privacy</td>
+<td>Not yet supplied</td>
+<td>No teacher-directed change claimed</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>CP-02</td>
+<td>Working multilingual site, tests, accessibility and release</td>
+<td>Not yet supplied</td>
+<td>No teacher approval claimed</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<p>After each real meeting, append the exact feedback summary, changed FR/NFR/backlog IDs, decision, commit and follow-up checks. Do not backdate or fill these rows with AI-generated approval.</p>
+<h2>T2. Content, privacy and ethics</h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Language(s)</th>
+<th>Source</th>
+<th>Owner</th>
+<th>Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name/introduction</td>
+<td>en, kk, ru</td>
+<td>Supplied by requester for Erzhan; AI-assisted wording</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>University/major</td>
+<td>en, kk, ru</td>
+<td>KBTU from shared assignment context; IS supplied; owner reconfirmation pending</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Generic school</td>
+<td>en, kk, ru</td>
+<td>Supplied generic school label; no number/location</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Gaming</td>
+<td>en, kk, ru</td>
+<td>Supplied interest</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Barista experience</td>
+<td>en, kk, ru</td>
+<td>Supplied; explicitly confirmed as work experience</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Level/direction/future goal</td>
+<td>en, kk, ru</td>
+<td>Intermediate/backend/become a good programmer supplied; learning plan AI-assisted</td>
+<td>Erzhan Beibarys</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Completed subjects</td>
+<td>all planned</td>
+<td>Not supplied; do not borrow another student's subjects</td>
+<td>Erzhan Beibarys</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>Achievements</td>
+<td>all planned</td>
+<td>Not supplied; no invented awards</td>
+<td>Erzhan Beibarys</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>Formal extracurriculars</td>
+<td>all planned</td>
+<td>Not supplied; gaming is informal interest only</td>
+<td>Erzhan Beibarys</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>Public professional contact</td>
+<td>en, kk, ru</td>
+<td>GitHub owner ebeibarys observed after manual account sign-in</td>
+<td>Erzhan Beibarys / GitHub</td>
+<td>public</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>all</td>
+<td>No URL supplied</td>
+<td>Erzhan Beibarys</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>EB mark/request-path art/coffee and game motifs</td>
+<td>language-neutral + translated labels</td>
+<td>Original SVG, HTML and CSS authored in this project with AI assistance</td>
+<td>Project author for Erzhan</td>
+<td>public</td>
+</tr>
+<tr>
+<td>Private portraits/group photos</td>
+<td>all</td>
+<td>None used; no permissions collected</td>
+<td>Potential photographers/subjects</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>Certificates/grades/documents</td>
+<td>all</td>
+<td>None used; no certificate claims</td>
+<td>Potential issuing bodies / Erzhan</td>
+<td>omitted</td>
+</tr>
+<tr>
+<td>Passwords/tokens/hosting admin details</td>
+<td>not applicable</td>
+<td>Account service UI; never part of artifacts</td>
+<td>Account holder</td>
+<td>private</td>
+</tr>
+<tr>
+<td>Student identifier</td>
+<td>URL only</td>
+<td>User supplied for assignment hosting subdomain; not in page content</td>
+<td>Erzhan Beibarys</td>
+<td>omitted from page; public only through chosen URL</td>
+</tr>
+<tr>
+<td>Locale preference</td>
+<td>not user-authored copy</td>
+<td>Only optional localStorage key erzhan.portfolio.locale</td>
+<td>Visitor device</td>
+<td>private</td>
+</tr>
+<tr>
+<td>Screenshots/test output</td>
+<td>en, kk, ru</td>
+<td>Generated from this project; no account UI screenshots</td>
+<td>Project author</td>
+<td>public</td>
+</tr>
+</tbody>
+</table>
+<p>Complete key-level content inventory: docs/translations.csv contains all 75 keys and their en/kk/ru values. docs/content-inventory.csv records source/ownership/classification. All dictionaries have equal key sets. Translations preserve meaning but require the owner's language review. No third-party photo/icon/certificate is used. Obtain explicit subject/photographer permission before adding any third-party photo; classify it before publication. Do not use private images without real server-side access control, which is excluded here.</p>
+<p>Originality: new composition, new EB artwork, independent copy and independently generated source; no name-swapped copy of the prior portfolio. AI assistance is disclosed; the owner must understand and evaluate the work. Barista experience does not establish particular professional skills, dates or employer. Future backend topics are ambitions, not completed projects.</p>
+<h2>T3. Software design and UML</h2>
+<p>Design: semantic static HTML offers English fallback; local CSS supplies responsive layout and finite optional motion; locales.js contains fixed dictionaries; app.js owns locale and conceptual-step state. No server application, authentication or database. Optional localStorage contains a locale only. External boundaries are static hosting, Tailwind CDN and deliberate GitHub navigation.</p>
+<p>Decisions: DEC-01 static architecture fits free hosting; DEC-02 complete shared-key dictionaries and textContent prevent HTML injection; DEC-03 native wrap navigation avoids hidden mobile menus; DEC-04 educational walkthrough makes learning direction concrete without inventing a real backend; DEC-05 original code-native artwork avoids photo/privacy/licensing issues; DEC-06 finite motion plus reduced-motion support.</p>
+<h3>Use-case model</h3>
+<p><img alt=" Use-case model " src="../docs/diagrams/use-case.png" /></p>
+<p>Editable PlantUML: docs/uml/use-case.puml.</p>
+<pre><code class="language-plantuml">@startuml
+title Erzhan portfolio - use cases
+left to right direction
+actor Visitor
+actor &quot;Keyboard visitor&quot; as Keyboard
+actor &quot;Portfolio owner&quot; as Owner
+rectangle &quot;Static portfolio&quot; {
+ usecase &quot;Read profile and learning goals&quot; as Read
+ usecase &quot;Choose kk / ru / en&quot; as Language
+ usecase &quot;Explore request walkthrough&quot; as Lab
+ usecase &quot;Follow public GitHub link&quot; as Contact
+ usecase &quot;Navigate using keyboard&quot; as Nav
+ usecase &quot;Maintain truthful public content&quot; as Edit
+}
+Visitor --&gt; Read
+Visitor --&gt; Language
+Visitor --&gt; Lab
+Visitor --&gt; Contact
+Keyboard --|&gt; Visitor
+Keyboard --&gt; Nav
+Owner --&gt; Edit
+note right of Lab : Educational browser-only model\nNo real API or database
+@enduml
+</code></pre>
+<h3>Component/architecture model</h3>
+<p><img alt=" Component/architecture model " src="../docs/diagrams/components.png" /></p>
+<p>Editable PlantUML: docs/uml/components.puml.</p>
+<pre><code class="language-plantuml">@startuml
+title Erzhan portfolio - component architecture
+left to right direction
+actor Visitor
+node &quot;Visitor browser&quot; {
+ component &quot;index.html\nsemantic English fallback&quot; as HTML
+ component &quot;styles.css\nresponsive design + motion&quot; as CSS
+ component &quot;locales.js\nen / kk / ru dictionaries&quot; as Copy
+ component &quot;app.js\nlanguage + walkthrough state&quot; as App
+ database &quot;Optional localStorage\nlocale only&quot; as Store
+}
+node &quot;InfinityFree free hosting&quot; {
+ artifact &quot;htdocs: static dist files&quot; as Host
+}
+cloud &quot;jsDelivr\nTailwind browser CDN&quot; as CDN
+cloud &quot;Public GitHub\nprofile and repository&quot; as GitHub
+Visitor --&gt; HTML
+Host --&gt; HTML : HTTPS files
+HTML --&gt; CSS
+HTML --&gt; App
+App --&gt; Copy : reads copy
+App --&gt; HTML : textContent + metadata
+App --&gt; Store : safe get / set
+CDN --&gt; HTML : optional framework reset
+HTML --&gt; GitHub : external links
+note bottom of Host : Provider may require a first-visit\nJavaScript browser verification cookie.
+note bottom of App : Walkthrough state is in memory.\nNo backend, authentication or input submission.
+@enduml
+</code></pre>
+<h3>Interaction sequence</h3>
+<p><img alt=" Interaction sequence " src="../docs/diagrams/language-sequence.png" /></p>
+<p>Editable PlantUML: docs/uml/language-sequence.puml.</p>
+<pre><code class="language-plantuml">@startuml
+title Erzhan portfolio - language and walkthrough interaction
+actor Visitor
+participant &quot;Language button&quot; as Button
+participant &quot;app.js&quot; as App
+participant &quot;locales.js&quot; as Copy
+participant &quot;DOM + metadata&quot; as DOM
+database &quot;localStorage&quot; as Store
+Visitor -&gt; Button : choose locale
+Button -&gt; App : switchLanguage(value)
+App -&gt; App : allow supported locale or use en
+App -&gt; Copy : read dictionary
+Copy --&gt; App : text and accessible labels
+App -&gt; DOM : update textContent, title, description, lang
+App -&gt; DOM : keep selected request step; update its text
+App -&gt; DOM : set locale and step aria-pressed
+App -&gt; Store : try set locale
+alt storage available
+ Store --&gt; App : preference saved
+else storage blocked
+ Store --&gt; App : exception caught; page remains usable
+end
+note over Button,DOM : No navigation/reload is triggered.\nSection hash and button focus are preserved.
+Visitor -&gt; App : select Receive / Process / Respond
+App -&gt; DOM : update polite live-region explanation
+note right of DOM : No request is sent to an API.
+@enduml
+</code></pre>
+<h2>T4. Vibe-coded implementation</h2>
+<p>The implementation is ready in dist/. Its original visual direction uses white/cobalt, editorial typography, a request-path illustration, asymmetric profile cards and an educational lab. All local assets are code-native; there are no downloaded photos/fonts.</p>
+<pre><code class="language-text">dist/index.html
+dist/assets/styles.css
+dist/assets/locales.js
+dist/assets/app.js
+dist/assets/mark.svg
+scripts/serve.cjs
+tests/verify.cjs
+docs/ + evidence/ + reports/
+</code></pre>
+<p>Serve using <code>node scripts/serve.cjs</code>; local address http://127.0.0.1:4174/. No build is required. Upload only dist contents to htdocs. app.js only changes fixed text, metadata, pressed states and the selected-step explanation; it does not send API requests or collect input.</p>
+<p>First usable source is preserved in evidence/first-usable-output.zip, before the accessible-name/motion fixes. Git history distinguishes implementation from fixes/docs; no retroactive development history is invented.</p>
+<h2>T5. Multilingual and accessible experience</h2>
+<p>Reference: https://www.w3.org/TR/WCAG21/ (consulted 6 December 2026). This is a target/checklist, not a conformance statement.</p>
+<ul>
+<li>[x] One h1, logical section headings, main/nav/header/footer landmarks; meaningful link text.</li>
+<li>[x] Skip-to-main link and focusable main; native keyboard links/buttons, no custom cursor or scroll interception.</li>
+<li>[x] Visible focus styles; selected language/step uses aria-pressed plus visible styling.</li>
+<li>[x] Accessible language names contain the visible EN/RU/KK codes; each language button has its own lang.</li>
+<li>[x] html.lang, metadata and all text/accessibility-label keys change with locale.</li>
+<li>[x] Polite atomic live region announces the walkthrough explanation; decorative marks use aria-hidden.</li>
+<li>[x] Illustration has a translated descriptive accessible name and a visible caption explaining its limitations.</li>
+<li>[x] Body text &gt;=16px, meaningful secondary text &gt;=14px; buttons &gt;=44px high; wrapping/mobile layouts.</li>
+<li>[x] Local no-JS fallback; controls are hidden until behaviour attaches.</li>
+<li>[x] Decorative motion stops after four seconds and is absent under prefers-reduced-motion.</li>
+<li>[x] Automated no-overflow at 320/375/768/1440, all three locales.</li>
+<li>[x] Six axe scans after fixes: zero selected WCAG 2.1 A/AA violations; incomplete contrast items require manual review.</li>
+<li>[ ] Human screen-reader reading order, names, announcements and language pronunciation.</li>
+<li>[ ] 200% text resize, 400% browser zoom / 320px reflow and prescribed text spacing without loss.</li>
+<li>[ ] Human contrast inspection including diagram text, focus boundaries and hover/pressed states.</li>
+<li>[ ] Keyboard focus visibility and not hidden by sticky header at every section and viewport.</li>
+<li>[ ] Another-person usability tasks and translation proofreading.</li>
+</ul>
+<p>Palette: body #14213d on white; secondary #4e5c72 on white or #f6f8fd; primary #1648df on white; white on #1648df. These choices require measured/manual review, especially composited decoration. No audio/video, drag, pointer-only interaction, input form or time-limited task is present.</p>
+<h3>Language-switching implementation</h3>
+<pre><code class="language-javascript">(() =&gt; {
+  'use strict';
+  const copies = window.PORTFOLIO_COPY;
+  if (!copies || !copies.en) return;
+  const storageKey = 'erzhan.portfolio.locale';
+  let locale = 'en';
+  let step = 'Client';
+  const languages = [...document.querySelectorAll('[data-lang]')];
+  const steps = [...document.querySelectorAll('[data-step]')];
+  const hasLocale = value =&gt; Object.prototype.hasOwnProperty.call(copies, value);
+  const updateStep = () =&gt; {
+    const copy = copies[locale];
+    document.querySelector('[data-detail-title]').textContent = copy['detail' + step + 'Title'];
+    document.querySelector('[data-detail-text]').textContent = copy['detail' + step + 'Text'];
+    steps.forEach(button =&gt; button.setAttribute('aria-pressed', String(button.dataset.step === step)));
+  };
+  const switchLanguage = value =&gt; {
+    locale = hasLocale(value) ? value : 'en';
+    const copy = copies[locale];
+    document.documentElement.lang = locale;
+    document.title = copy.title;
+    document.querySelector('meta[name=&quot;description&quot;]').content = copy.description;
+    document.querySelectorAll('[data-text]').forEach(node =&gt; {
+      if (Object.prototype.hasOwnProperty.call(copy, node.dataset.text)) node.textContent = copy[node.dataset.text];
+    });
+    document.querySelectorAll('[data-aria]').forEach(node =&gt; {
+      if (Object.prototype.hasOwnProperty.call(copy, node.dataset.aria)) node.setAttribute('aria-label', copy[node.dataset.aria]);
+    });
+    languages.forEach(button =&gt; button.setAttribute('aria-pressed', String(button.dataset.lang === locale)));
+    updateStep();
+    try { localStorage.setItem(storageKey, locale); } catch { /* Storage is optional. */ }
+  };
+  languages.forEach(button =&gt; button.addEventListener('click', () =&gt; switchLanguage(button.dataset.lang)));
+  steps.forEach(button =&gt; button.addEventListener('click', () =&gt; {
+    if (!['Client', 'Logic', 'Data'].includes(button.dataset.step)) return;
+    step = button.dataset.step;
+    updateStep();
+  }));
+  let saved = 'en';
+  try { saved = localStorage.getItem(storageKey) || 'en'; } catch { /* English fallback. */ }
+  switchLanguage(saved);
+  document.querySelector('.languages').hidden = false;
+  document.querySelector('.steps').hidden = false;
+})();
+
+</code></pre>
+<p>The same selected lab step is translated after locale changes. The user's section hash/button focus is preserved because language switching does not navigate or replace HTML. The locale is the only project-owned persistent data. Controls become visible only when their handlers are attached.</p>
+<h2>T6. Testing, security and quality improvement</h2>
+<p>Scope: Chromium-based Edge and Chrome locally; three languages and four widths. The test runner saves results and six screenshots. Automated assertions complement human accessibility checks.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Procedure and expected result</th>
+<th>Trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TC-01</td>
+<td>Verify one h1, correct author and absence of another student's details/ID in body.</td>
+<td>AC-01, AC-02, AC-10</td>
+</tr>
+<tr>
+<td>TC-02</td>
+<td>Compare all locale key sets.</td>
+<td>AC-05, AC-17</td>
+</tr>
+<tr>
+<td>TC-03</td>
+<td>Switch every locale, inspect all mapped text, metadata and pressed states.</td>
+<td>AC-05</td>
+</tr>
+<tr>
+<td>TC-04</td>
+<td>Each locale at 320/375/768/1440: no overflow, readable hero size, valid anchor targets.</td>
+<td>AC-12, AC-14</td>
+</tr>
+<tr>
+<td>TC-05</td>
+<td>Keep #lab and keyboard focus while switching; persist locale after reload.</td>
+<td>AC-05, AC-06</td>
+</tr>
+<tr>
+<td>TC-06</td>
+<td>Store <strong>proto</strong> as unsupported locale; reload falls back to English.</td>
+<td>AC-06</td>
+</tr>
+<tr>
+<td>TC-07</td>
+<td>Choose each lab step; expected explanation and pressed state, no network requests.</td>
+<td>AC-09</td>
+</tr>
+<tr>
+<td>TC-08</td>
+<td>First Tab reveals skip link; Enter focuses main.</td>
+<td>AC-07</td>
+</tr>
+<tr>
+<td>TC-09</td>
+<td>Emulate reduced motion; no flow animation/smooth scroll.</td>
+<td>AC-14</td>
+</tr>
+<tr>
+<td>TC-10</td>
+<td>Inspect no forms/input/password/iframes, intended public profile and no page errors.</td>
+<td>AC-08, AC-10, AC-15</td>
+</tr>
+<tr>
+<td>TC-11</td>
+<td>Block CDN and deny storage; layout and language switching still work.</td>
+<td>AC-18</td>
+</tr>
+<tr>
+<td>TC-12</td>
+<td>Disable JS locally; English and section links work; inert controls hidden.</td>
+<td>AC-18</td>
+</tr>
+<tr>
+<td>TC-13</td>
+<td>axe selected WCAG 2.1 A/AA rules, all locales at 375/1440.</td>
+<td>AC-14</td>
+</tr>
+<tr>
+<td>TC-14</td>
+<td>Another person: find education, change to Kazakh, find GitHub; record completion/time/difficulties.</td>
+<td>AC-13; PENDING</td>
+</tr>
+<tr>
+<td>TC-15</td>
+<td>Manual screen reader, 200% text resize, 320px reflow, text-spacing override, contrast and focus visibility/obscuration.</td>
+<td>AC-14; PENDING</td>
+</tr>
+<tr>
+<td>TC-16</td>
+<td>Hosted HTTPS, path case, all assets, all locales/anchors/lab, mixed content, fresh first visit, storage and provider challenge.</td>
+<td>AC-15; PENDING</td>
+</tr>
+<tr>
+<td>TC-17</td>
+<td>Hosted mobile Lighthouse, date/version/device/score and raw report; target &gt;=90 or record exception.</td>
+<td>AC-16; PENDING</td>
+</tr>
+</tbody>
+</table>
+<p>Known limits: both tested browsers use Chromium; no Safari/Firefox or physical mobile device run is claimed. Axe has manual-review contrast items for the decorative diagram. Passing automation does not establish WCAG conformance. No other-person feedback, teacher checkpoint or hosted check is invented.</p>
+<h3>Actual local results</h3>
+<p>Recorded at 2026-12-06T15:47:25.965Z: 50 passing assertions, 0 failures across Edge and Chrome. Raw evidence: evidence/tests.json; six full-page local screenshots in evidence/.</p>
+<p>Initial six axe scans reported a label/content/name mismatch on each language button. After the label fix six repeated scans have zero selected WCAG 2.1 A/AA violations; three incomplete contrast nodes per scan still need human review. Before and after JSON are retained. The first preview also exposed a CDN-reset typography defect, corrected by explicit components-layer heading styling. Flow motion was shortened to one four-second pass. No hosted score or another-person result is borrowed from the prior website.</p>
+<p>Threat model: public read-only static site, no authentication or private assets. Assets: source integrity, truthful public information and visitor privacy. Adversaries: malicious input if future forms are added; compromised hosting/Git account or CDN; accidental publication of private content. Trust boundaries: browser to InfinityFree/jsDelivr, browser to external GitHub, optional browser storage. The walkthrough does not cross a network boundary.</p>
+<ul>
+<li>[x] No passwords, access tokens, private account exports or hosting control-panel details in deliverables.</li>
+<li>[x] No private photos, grades, certificates, address, phone or employer details.</li>
+<li>[x] No login or cosmetic access control; authentication is excluded. Do not add private media without real server-side authorization and a revised threat model.</li>
+<li>[x] Fixed dictionaries only, textContent for translated text; no user-controlled HTML or eval.</li>
+<li>[x] Locale allowlist uses own properties; storage exceptions caught; no secret stored in localStorage.</li>
+<li>[x] No forms, file uploads, analytics or backend endpoint. No consent-dependent feature is silently enabled.</li>
+<li>[x] Same-tab HTTPS external links; no window.opener interaction.</li>
+<li>[x] CDN version pinned, local CSS fallback present. Pinning is not a cryptographic integrity guarantee; CDN compromise is residual risk.</li>
+<li>[x] Provider browser-check cookie/JavaScript and CDN requests disclosed. No claim of a cookie-free host.</li>
+<li>[ ] Validate hosted TLS and absence of mixed content on this project's final URL.</li>
+<li>[ ] Confirm owner-approved public facts and translations, including ID-bearing subdomain disclosure.</li>
+<li>[ ] Review hosting account security manually; never export secrets into the repo.</li>
+</ul>
+<p>Response: if private content or a compromised file appears, unpublish/replace the affected files, rotate compromised credentials through the account holder, restore a reviewed Git version and record the incident without exposing secrets. Only dist contents are uploaded to htdocs; report/source/evidence archives stay outside the website root.</p>
+<h2>T7. Repository, AI workflow and code review</h2>
+<p>Repository target: https://github.com/ebeibarys/erzhan-portfolio-tsis01. The selected account ebeibarys was observed after manual sign-in. Publication must be verified separately; a planned URL is not proof of upload. README contains local setup, structure, AI assistance, privacy and deployment instructions. AGENTS.md forbids fabricated facts/evidence and describes safe changes.</p>
+<p>AI use: requirements -&gt; independent visual concept -&gt; semantic implementation -&gt; dictionary/state behaviour -&gt; executable checks -&gt; in-process review/fixes -&gt; documented handoff. Prompts and outputs must be evaluated, not simply accepted. docs/ai-workflow.md and 03_AI_Evidence document partial actual visible exchanges and explicit gaps. At least six full genuine exchanges with personal evaluations are still required; excerpt records and unexecuted prompt templates do not satisfy this requirement. No independent review agent was used.</p>
+<p>This review was carried out in the same AI-assisted development session. It is not an independent agent or a teacher approval. Findings are grounded in observed code or actual test output.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Finding and evidence</th>
+<th>Decision and validation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RV-01</td>
+<td>Preview showed a tiny hero heading after the Tailwind CDN reset loaded. Local base-layer heading rules were overridden.</td>
+<td>Accepted. Moved explicit heading typography into the components layer. TC-04 verifies heading size with CDN and TC-11 without CDN.</td>
+</tr>
+<tr>
+<td>RV-02</td>
+<td>Six initial axe scans reported label-content-name-mismatch on KK/RU/EN buttons.</td>
+<td>Accepted. Accessible names now begin with visible codes, e.g. EN - English. Before-fix output is retained. Six subsequent scans have zero selected-rule violations.</td>
+</tr>
+<tr>
+<td>RV-03</td>
+<td>Decorative flow initially used infinite animation.</td>
+<td>Accepted. Changed it to one four-second pass and disabled it entirely for reduced motion. No ongoing distraction or pause-control dependency.</td>
+</tr>
+<tr>
+<td>RV-04</td>
+<td>localStorage may throw, contain unsupported values or a prototype-like key.</td>
+<td>Accepted prevention. Own-property locale allowlist and try/catch; TC-06 and TC-11 exercise failure paths.</td>
+</tr>
+<tr>
+<td>RV-05</td>
+<td>Backend illustration might imply a deployed service or proven backend experience.</td>
+<td>Accepted. Illustration and lab explicitly say conceptual/browser-only; no API/database connection. TC-07 records zero network requests while interacting.</td>
+</tr>
+<tr>
+<td>RV-06</td>
+<td>Requester did not supply courses/awards.</td>
+<td>Accepted content blocker. Do not import another student's facts. FR-11 and owner-confirmation.md stay open.</td>
+</tr>
+<tr>
+<td>RV-07</td>
+<td>Custom pointer and inertial scrolling would add effects.</td>
+<td>Rejected design alternative, not an external reviewer quote. Native scrolling and pointer support predictable keyboard/mobile behaviour.</td>
+</tr>
+</tbody>
+</table>
+<p>Checklist: truthful content; no secrets; original graphics/copy; equal locale keys; correct metadata; no innerHTML/input sink; safe storage; keyboard focus; no overflow; reduced motion; CDN failure; provider privacy disclosure; source/report paths outside htdocs; actual evidence rather than invented results. Human verification of findings, translations, screen-reader behaviour and personal claims remains pending.</p>
+<h3>Git workflow</h3>
+<pre><code class="language-bash">git init -b main
+git add dist docs scripts tests README.md AGENTS.md THIRD_PARTY_NOTICES.md
+git commit -m &quot;feat: original Erzhan portfolio&quot;
+# Review evidence, fix defects, commit each real change.
+git remote add origin https://github.com/ebeibarys/erzhan-portfolio-tsis01.git
+git push -u origin main
+# Tag only a reviewed snapshot; human assessment gaps stay explicit.
+</code></pre>
+<p>Do not commit secrets or use another student's Git author/account for this repository. A single AI doing its own review must be described as in-process review, not independent agent approval. If an independent agent review is later required, preserve its actual prompt/output and disclose it separately.</p>
+<h2>T8. Deployment, launch evidence and reflection</h2>
+<p>Status: signed into the friend's separate account. Requested free subdomain 24b031745.freedev.app passed the availability check. Hosting account password/account creation still requires account-holder action; no upload or live launch is claimed here.</p>
+<ol>
+<li>In InfinityFree select the free $0 plan. Keep the requested free subdomain; do not buy a domain or premium service.</li>
+<li>The account holder completes hosting-password creation and any service agreement/CAPTCHA. Passwords/codes must stay in the provider UI.</li>
+<li>Wait until the account is Active. Open its File Manager and the selected domain's htdocs directory.</li>
+<li>Use Upload -&gt; Upload &amp; Unzip with Website-Upload.zip, which contains index.html and assets/ directly. The homepage must be htdocs/index.html, not htdocs/dist/index.html.</li>
+<li>Keep provider files unless their removal is necessary and authorised. Never upload reports, evidence, .git, account exports or source ZIPs.</li>
+<li>Visit the HTTPS domain in a fresh browser, let the normal provider check finish, inspect the expected author/title and verify every asset path. Do not bypass certificate warnings.</li>
+<li>Check en/kk/ru, language persistence, all anchors, lab states, 320/375/768/1440 layouts, keyboard, GitHub profile/repository links and no mixed content/errors.</li>
+<li>Record screenshot/date/time, final code commit and URL in 04_Demo.txt/evidence/launch.json. Record the host's first-visit JavaScript/cookie behaviour.</li>
+<li>Run hosted mobile Lighthouse; save raw report, conditions and score. If target &gt;=90 is missed, investigate/fix or explicitly document an exception. Do not reuse another site's result.</li>
+<li>Push reviewed source/evidence to the friend's GitHub and archive a release. Roll back by restoring dist files from a known reviewed commit.</li>
+</ol>
+<p>Launch evidence template:</p>
+<pre><code class="language-json">{&quot;status&quot;:&quot;pending&quot;,&quot;url&quot;:&quot;https://24b031745.freedev.app/&quot;,&quot;sourceCommit&quot;:null,&quot;verifiedAt&quot;:null,&quot;https&quot;:null,&quot;localeChecks&quot;:null,&quot;screenshots&quot;:[],&quot;limitations&quot;:[]}
+</code></pre>
+<p>For delivery include 01_Report.pdf, 02_Source.zip or repository link, 03_AI_Evidence.pdf and 04_Demo.txt. Reports explicitly distinguish prepared artifacts from completed human work. Never invent teacher approval or another-person testing.</p>
+<h3>Reflection</h3>
+<p>This is an unfilled template. The student must write a truthful personal reflection in their own voice; no completed personal reflection is claimed.</p>
+<p>Suggested allocation:</p>
+<ol>
+<li>Context and ownership (70-90 words): why you selected this original design; confirm supplied facts, experience and what you intentionally kept private.</li>
+<li>AI collaboration (90-120 words): identify actual prompts/responses; explain an accepted suggestion and a rejected or corrected suggestion. Cite evidence IDs rather than inventing a dialogue.</li>
+<li>Engineering learning (90-120 words): explain the CDN heading reset, accessible-name issue, safe locale storage or another issue you actually reviewed and understood.</li>
+<li>Testing and supervision (80-110 words): describe tests you actually performed, another-person feedback and real teacher checkpoints; distinguish automated results from human validation. Leave this incomplete until those events occur.</li>
+<li>Limitations and next steps (70-100 words): courses/achievements confirmation, translation/accessibility review, hosted verification/performance, and future backend learning.</li>
+</ol>
+<p>Final word count: [fill after writing]. Student approval/date: [pending]. Teacher feedback reference: [pending]. Avoid claiming you wrote or personally tested something you did not do.</p>
+<h3>Submission readiness</h3>
+<p>Prepared: independent static source, three languages, original artwork/layout, baseline and two-iteration backlog, content inventory, three UML sources/renders, accessibility/security/test plans, real local test/scan evidence, review and deployment instructions.</p>
+<p>Pending: owner-confirmed courses/achievements/KBTU/school wording, human translation/accessibility/usability review, two real supervision checkpoints, at least six full authentic AI exchanges with personal evaluations, 400-600 word student reflection, source publication verification and hosted/performance evidence. The assignment is not represented as fully complete while these remain open.</p>
+<p>References: <a href="https://www.w3.org/TR/WCAG21/">WCAG 2.1</a>; <a href="https://tailwindcss.com/docs/installation/play-cdn">Tailwind Play CDN</a> (development-oriented distribution); <a href="https://dash.infinityfree.com/">InfinityFree dashboard</a>. Consulted 6 December 2026.</p></body></html>

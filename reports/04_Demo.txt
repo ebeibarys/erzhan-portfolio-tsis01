@@ -1,0 +1,8 @@
+Software Engineering - TSIS #01
+Author: Erzhan Beibarys
+Intended free website: https://24b031745.freedev.app/ (launch not yet verified)
+Intended repository: https://github.com/ebeibarys/erzhan-portfolio-tsis01 (publication not yet verified)
+Authentication: none; no test credentials.
+Status: original static website implemented; local checks recorded. Hosting account creation/password needs the account holder. No hosted performance score is claimed.
+Known gaps: courses/achievements and owner fact/translation review; manual accessibility/another-person tasks; real teacher checkpoints; six full genuine AI exchanges and evaluations; student-authored 400-600 word reflection. See report.
+Only dist contents belong in htdocs. No credentials/private media are included.

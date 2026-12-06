@@ -1,0 +1,19 @@
+element,language(s),source,owner,classification
+Name/introduction,"en, kk, ru",Supplied by requester for Erzhan; AI-assisted wording,Erzhan Beibarys,public
+University/major,"en, kk, ru",KBTU from shared assignment context; IS supplied; owner reconfirmation pending,Erzhan Beibarys,public
+Generic school,"en, kk, ru",Supplied generic school label; no number/location,Erzhan Beibarys,public
+Gaming,"en, kk, ru",Supplied interest,Erzhan Beibarys,public
+Barista experience,"en, kk, ru",Supplied; explicitly confirmed as work experience,Erzhan Beibarys,public
+Level/direction/future goal,"en, kk, ru",Intermediate/backend/become a good programmer supplied; learning plan AI-assisted,Erzhan Beibarys,public
+Completed subjects,all planned,Not supplied; do not borrow another student's subjects,Erzhan Beibarys,omitted
+Achievements,all planned,Not supplied; no invented awards,Erzhan Beibarys,omitted
+Formal extracurriculars,all planned,Not supplied; gaming is informal interest only,Erzhan Beibarys,omitted
+Public professional contact,"en, kk, ru",GitHub owner ebeibarys observed after manual account sign-in,Erzhan Beibarys / GitHub,public
+LinkedIn,all,No URL supplied,Erzhan Beibarys,omitted
+EB mark/request-path art/coffee and game motifs,language-neutral + translated labels,"Original SVG, HTML and CSS authored in this project with AI assistance",Project author for Erzhan,public
+Private portraits/group photos,all,None used; no permissions collected,Potential photographers/subjects,omitted
+Certificates/grades/documents,all,None used; no certificate claims,Potential issuing bodies / Erzhan,omitted
+Passwords/tokens/hosting admin details,not applicable,Account service UI; never part of artifacts,Account holder,private
+Student identifier,URL only,User supplied for assignment hosting subdomain; not in page content,Erzhan Beibarys,omitted from page; public only through chosen URL
+Locale preference,not user-authored copy,Only optional localStorage key erzhan.portfolio.locale,Visitor device,private
+Screenshots/test output,"en, kk, ru",Generated from this project; no account UI screenshots,Project author,public

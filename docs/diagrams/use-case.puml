@@ -1,0 +1,30 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam ArrowColor #1648df
+skinparam componentBackgroundColor #edf3ff
+skinparam usecaseBackgroundColor #edf3ff
+skinparam dpi 150
+title Erzhan portfolio - use cases
+left to right direction
+actor Visitor
+actor "Keyboard visitor" as Keyboard
+actor "Portfolio owner" as Owner
+rectangle "Static portfolio" {
+ usecase "Read profile and learning goals" as Read
+ usecase "Choose kk / ru / en" as Language
+ usecase "Explore request walkthrough" as Lab
+ usecase "Follow public GitHub link" as Contact
+ usecase "Navigate using keyboard" as Nav
+ usecase "Maintain truthful public content" as Edit
+}
+Visitor --> Read
+Visitor --> Language
+Visitor --> Lab
+Visitor --> Contact
+Keyboard --|> Visitor
+Keyboard --> Nav
+Owner --> Edit
+note right of Lab : Educational browser-only model\nNo real API or database
+@enduml
